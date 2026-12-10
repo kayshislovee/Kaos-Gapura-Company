@@ -15,9 +15,8 @@ export default function Process() {
         </div>
 
         <ol className="process-grid">
-          {process.steps.map((step, index) => (
+          {process.steps.map((step) => (
             <li className="process-step" key={step.title} data-reveal>
-              <span className="process-number">{String(index + 1).padStart(2, '0')}</span>
               <h3>{step.title}</h3>
               <p>{step.description}</p>
               <span className="process-note">{step.note}</span>

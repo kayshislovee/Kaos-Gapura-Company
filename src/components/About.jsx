@@ -9,7 +9,7 @@ function CheckIcon() {
 }
 
 export default function About() {
-  const { about, hero } = site
+  const { about } = site
 
   return (
     <section className="section about" id="about">
@@ -39,19 +39,34 @@ export default function About() {
             ))}
           </ul>
 
-          <div className="about-stats" data-reveal>
-            {hero.stats.map((stat) => (
-              <div className="stat" key={stat.label}>
-                <strong>{stat.value}</strong>
-                <span>{stat.label}</span>
-              </div>
-            ))}
+          <div className="about-audience" data-reveal>
+            <h3>{about.audience.title}</h3>
+            <div className="audience-chips">
+              {about.audience.items.map((item) => (
+                <span key={item}>{item}</span>
+              ))}
+            </div>
           </div>
         </div>
 
-        <div className="about-aside" data-reveal aria-hidden="true">
-          <span className="aside-mark">MP</span>
+        <div className="about-aside" data-reveal>
+          {about.image ? (
+            <img className="about-photo" src={about.image} alt="Workshop Kaos Gapura Merah Putih" loading="lazy" />
+          ) : (
+            <span className="aside-mark" aria-hidden="true">MP</span>
+          )}
           <span className="aside-note">{about.badge}</span>
+        </div>
+      </div>
+
+      <div className="container about-extra">
+        <div className="about-values">
+          {about.values.map((value) => (
+            <article className="value-card" key={value.title} data-reveal>
+              <h4>{value.title}</h4>
+              <p>{value.text}</p>
+            </article>
+          ))}
         </div>
       </div>
     </section>

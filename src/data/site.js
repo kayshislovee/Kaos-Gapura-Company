@@ -18,8 +18,8 @@ export const site = {
   brandTop: 'Kaos Gapura',
   brandBottom: 'Merah Putih',
   brandFull: 'Kaos Gapura Merah Putih',
-  tagline: 'Kaos, Jaket & Merchandise — Custom Sesuai Permintaan.',
-  whatsappGreeting: 'Halo Kaos Gapura Merah Putih, saya ingin bertanya tentang pemesanan.',
+    tagline: 'Konveksi Kaos, Jaket & Merchandise — Custom Sesuai Permintaan.',
+  whatsappGreeting: 'Halo Kaos Gapura Merah Putih, saya ingin bertanya tentang pemesanan produksi.',
   nav: [
     { label: 'Beranda', href: '#home' },
     { label: 'Tentang', href: '#about' },
@@ -29,38 +29,58 @@ export const site = {
     
   ],
   hero: {
-    eyebrow: 'Kaos · Jaket · Merchandise',
+    eyebrow: 'Konveksi · Kaos · Jaket · Merchandise',
     titleTop: 'Kaos, Jaket &',
     titleBottom: 'Merchandise Custom',
     description:
-      'Dari kaos dan jaket hingga medali, nametag, dan totebag — semua bisa dibuat sesuai desain dan kebutuhanmu.',
+      'Konveksi kaos, jaket, dan merchandise custom. Dari desain, sablon, bordir, sampai jahit, semua dikerjakan sesuai kebutuhanmu.',
     primaryCta: { label: 'Lihat Produk', href: '#products' },
     secondaryCta: {
       label: 'Pesan via WhatsApp',
       href: waLink('Halo Kaos Gapura Merah Putih, saya ingin membuat pesanan.'),
     },
     meta: ['Kaos · Jaket · Merchandise', 'Custom sesuai permintaan'],
-    // GANTI dengan angka asli (jumlah proyek, tahun pengalaman, dll) jika sudah siap
-    stats: [
-      { value: '3', label: 'Lini produk' },
-      { value: 'Custom', label: 'Sesuai permintaan' },
-      { value: 'WA', label: 'Konsultasi cepat' },
-    ],
   },
   about: {
     label: '01 / Tentang Kami',
     title: 'Satu tempat untuk semua kebutuhan custom.',
-    paragraphs: [
-      'Kaos Gapura Merah Putih adalah toko yang melayani pembuatan kaos, jaket, dan berbagai merchandise sesuai permintaan pelanggan — untuk komunitas, sekolah, instansi, perusahaan, maupun acara pribadi.',
-      'Kamu cukup ceritakan ide dan jumlah yang dibutuhkan. Kami bantu dari pilihan bahan dan model sampai produk jadi, dengan detail yang diperhatikan satu per satu.',
+     paragraphs: [
+      'Kaos Gapura Merah Putih adalah konveksi yang memproduksi kaos, jaket, dan berbagai merchandise custom sesuai permintaan, untuk komunitas, sekolah, instansi, perusahaan, maupun acara pribadi.',
+      'Kamu cukup ceritakan desain, jumlah, dan kebutuhanmu. Kami bantu dari pemilihan bahan dan model sampai produk jadi.'
     ],
     features: [
-      'Kaos & jaket custom, pilihan bahan dan model fleksibel',
+      'Produksi kaos & jaket custom',
       'Sablon & bordir sesuai desain',
-      'Medali, nametag, totebag, dan merchandise lainnya',
-      'Bisa konsultasi desain sebelum produksi',
+      'Pilihan bahan, warna, dan model fleksibel',
+      'Topi, Medali, nametag, totebag, dan merchandise lainnya',
     ],
-    badge: 'Dibuat dengan perhatian penuh',
+    badge: '',
+    // GANTI: foto workshop/tim, taruh di public/images/. Kosongkan ('') kalau belum ada.
+    image: 'public/images/logo.png',
+    // GANTI: tulis makna nama & logo dengan cerita aslimu
+    
+    audience: {
+      title: 'Kami melayani',
+      items: ['Komunitas', 'Sekolah & Kampus', 'Instansi', 'Perusahaan', 'Panitia Event', 'Perorangan'],
+    },
+    values: [
+      {
+        title: 'Bisa Dibantu Desain',
+        text: 'Belum punya desain? Ceritakan idenya, kami bantu wujudkan jadi mockup.',
+      },
+      {
+        title: 'Bahan & Model Fleksibel',
+        text: 'Pilih bahan, warna, dan model sesuai kebutuhan dan anggaran.',
+      },
+      {
+        title: 'Jumlah Fleksibel',
+        text: 'Untuk pesanan kecil maupun besar, tanyakan dulu, kami carikan solusinya.',
+      },
+      {
+        title: 'Hasil Rapi & Diperiksa',
+        text: 'Setiap produk dicek sebelum dikemas dan dikirim.',
+      },
+    ],
   },
   products: {
     label: '02 / Produk',
@@ -70,7 +90,7 @@ export const site = {
     filters: ['Semua', 'Kaos', 'Jaket', 'Merchandise'],
     // shape: shirt | jacket | medal | nametag | tote | lanyard | keychain
     // tone:  sand | red | ink
-    // image: (opsional) '/images/products/nama-file.jpg' — kalau diisi, foto menggantikan ilustrasi
+    // Letakkan foto produk di public/images lalu isi image, misalnya '/images/kaos-custom.jpg'.
     items: [
       {
         category: 'Kaos',
@@ -81,6 +101,7 @@ export const site = {
         meta: 'Desain sesuai permintaan',
         shape: 'shirt',
         tone: 'red',
+        image: 'public/images/kaosmp.webp',
       },
       {
         category: 'Kaos',
@@ -91,6 +112,7 @@ export const site = {
         meta: 'Tanya stok & warna',
         shape: 'shirt',
         tone: 'sand',
+        image: '',
       },
       {
         category: 'Jaket',
@@ -101,6 +123,7 @@ export const site = {
         meta: 'Bahan & model bisa dipilih',
         shape: 'jacket',
         tone: 'ink',
+        image: '',
       },
       {
         category: 'Jaket',
@@ -111,6 +134,7 @@ export const site = {
         meta: 'Tanya model tersedia',
         shape: 'jacket',
         tone: 'red',
+        image: '',
       },
       {
         category: 'Merchandise',
@@ -121,6 +145,7 @@ export const site = {
         meta: 'Cocok untuk event',
         shape: 'medal',
         tone: 'sand',
+        image: '',
       },
       {
         category: 'Merchandise',
@@ -131,6 +156,7 @@ export const site = {
         meta: 'Desain sesuai permintaan',
         shape: 'nametag',
         tone: 'ink',
+        image: '',
       },
       {
         category: 'Merchandise',
@@ -141,6 +167,7 @@ export const site = {
         meta: 'Cocok untuk souvenir',
         shape: 'tote',
         tone: 'sand',
+        image: '',
       },
       {
         category: 'Merchandise',
@@ -151,16 +178,18 @@ export const site = {
         meta: 'Tanya bahan tersedia',
         shape: 'lanyard',
         tone: 'red',
+        image: 'public/images/lanyard.webp',
       },
-      {
+            {
         category: 'Merchandise',
         badge: 'Custom',
-        name: 'Gantungan Kunci & Lainnya',
+        name: 'Topi Custom',
         description:
-          'Gantungan kunci dan merchandise lain sesuai ide kamu. Ceritakan kebutuhanmu, kami carikan solusinya.',
-        meta: 'Tanya via WhatsApp',
-        shape: 'keychain',
-        tone: 'ink',
+          'Topi dengan bordir atau sablon logo sesuai desainmu. Cocok untuk komunitas, tim, event, dan seragam.',
+        meta: 'Tanya model tersedia',
+        shape: 'cap',
+        tone: 'red',
+         image: 'public/images/topi.webp',
       },
     ],
   },
@@ -182,7 +211,7 @@ export const site = {
     details: [
       { label: 'WhatsApp', value: '+62 831-1458-8512', href: waLink() },
       { label: 'Email', value: 'halo@gapuramerahputih.co.id', href: 'mailto:halo@gapuramerahputih.co.id' },
-      { label: 'Alamat', value: 'Jl. Raya Utama No. 88, Jakarta' },
+      { label: 'Alamat', value: 'Jl. Raya Tojan Jl. Raya Pering No.Br Blok C10, Pering, Kec. Blahbatuh, Kabupaten Gianyar, Bali' },
       { label: 'Jam kerja', value: 'Senin – Sabtu, 09.00 – 18.00 WIB' },
     ],
   },
@@ -219,13 +248,13 @@ export const site = {
         title: 'Konfirmasi & DP',
         description:
           'Setelah desain dan harga disetujui, lakukan pembayaran DP. Pesananmu masuk antrean produksi.',
-        note: 'DP: GANTI (mis. 50%)',
+        note: 'DP 50%',
       },
       {
         title: 'Produksi',
         description:
           'Pesanan dikerjakan: sablon, bordir, jahit, atau cetak sesuai jenis produk. Kamu bisa minta update foto progres.',
-        note: 'Estimasi: GANTI hari kerja',
+        note: '7 - 14 hari kerja',
       },
       {
         title: 'Pengecekan',
@@ -242,9 +271,9 @@ export const site = {
     ],
     info: [
       // GANTI dengan data asli
-      { label: 'Minimal order', value: 'GANTI (mis. 12 pcs)' },
-      { label: 'Estimasi produksi', value: 'GANTI (mis. 7–14 hari kerja)' },
-      { label: 'Pembayaran', value: 'GANTI (mis. Transfer / QRIS)' },
+      { label: 'Minimal order', value: 'minimal 6 pcs' },
+      { label: 'Estimasi produksi', value: '7–14 hari kerja' },
+      { label: 'Pembayaran', value: 'Cash, Transfer, QRIS' },
     ],
     cta: 'Mulai Pesan Sekarang',
   },
