@@ -193,6 +193,29 @@ export const site = {
       },
     ],
   },
+    gallery: {
+    label: '03 / Portofolio',
+    title: 'Sudah dipercaya mereka.',
+    description:
+      'Sebagian hasil produksi kami untuk instansi, sekolah, komunitas, dan perusahaan. Klik foto untuk memperbesar.',
+    // GANTI: isi dengan foto & nama asli. Taruh foto di public/images/gallery/
+    // image kosong ('') = tampil placeholder
+    items: [
+      { image: '/images/gallery/smapan.jpeg', client: 'SMA Negeri 8 Denpasar', project: 'Jaket', category: 'Kategori 1' },
+      { image: '/images/gallery/slayersmansa.jpeg', client: 'SMA Negeri 1 Denpasar', project: 'Slayer', category: 'Kategori 2' },
+      { image: '/images/gallery/sd3padsam.jpeg', client: 'SD Negeri 3 Padang Sambian', project: 'Polo', category: 'Kategori 3' },
+      { image: '/images/gallery/pmrsmk2.jpeg', client: 'SMK Negeri 2 Denpasar', project: 'Jaket', category: 'Kategori 4' },
+      { image: '/images/gallery/pmrresman.jpeg', client: 'SMA Negeri 2 Denpasar', project: 'Jaket', category: 'Kategori 5' },
+      { image: '/images/gallery/paskibgriasta.jpeg', client: 'SMP PGRI 8 Denpasar', project: 'Jaket', category: 'Kategori 6' },
+      { image: '/images/gallery/medaligriasta.jpeg', client: 'SMP PGRI 8 Denpasar', project: 'Medali', category: 'Kategori 7' },
+      { image: '/images/gallery/lafavela.jpeg', client: 'La Vafela', project: 'Kaos', category: 'Kategori 8' },
+      { image: '/images/gallery/jaketpmrmu.jpeg', client: 'MTs Miftahul Ulum Denpasar', project: 'Jaket', category: 'Kategori 9' },
+      { image: '/images/gallery/griasta.jpeg', client: 'SMP PGRI 8 Denpasar', project: 'Jaket', category: 'Kategori 10' },
+      { image: '/images/gallery/bajupolri2.jpeg', client: 'Polda Bali', project: 'Polo', category: 'Kategori 11' },
+      { image: '/images/gallery/bajupolri.jpeg', client: 'Polda Bali', project: 'Polo', category: 'Kategori 12' },
+      { image: '/images/gallery/alamjamurjaket.jpeg', client: 'Alam Jamur Denpasar', project: 'Jaket', category: 'Kategori 13' },
+    ],
+  },
   contact: {
     label: '03 / Hubungi Kami',
     title: 'Mari wujudkan ide kamu.',

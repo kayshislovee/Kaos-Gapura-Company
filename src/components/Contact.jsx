@@ -31,8 +31,8 @@ export default function Contact() {
   }
 
   return (
-    <section className="section contact" id="contact">
-      <div className="container contact-grid">
+<section className="section contact bg-charcoal has-image flip-image" id="contact">
+        <div className="container contact-grid">
         <div className="contact-copy">
           <p className="section-label" data-reveal>
             {contact.label}

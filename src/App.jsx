@@ -7,7 +7,7 @@ import Footer from './components/Footer.jsx'
 import WhatsAppFloat from './components/WhatsappFloat.jsx'
 import { useReveal } from './hooks/useReveal.js'
 import Process from './components/Process.jsx'
-
+import Gallery from './components/Gallery.jsx'
 export default function App() {
   useReveal()
 
@@ -20,6 +20,7 @@ export default function App() {
           <Hero />
           <About />
           <Products />
+          <Gallery />
             <Process />
           <Contact />
         </main>
