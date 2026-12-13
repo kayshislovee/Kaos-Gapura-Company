@@ -53,11 +53,11 @@ export const site = {
       'Produksi kaos & jaket custom',
       'Sablon & bordir sesuai desain',
       'Pilihan bahan, warna, dan model fleksibel',
-      'Topi, Medali, nametag, totebag, dan merchandise lainnya',
+      'Kaos, Medali, Jersey, Topi, dan merchandise lainnya',
     ],
     badge: '',
     // GANTI: foto workshop/tim, taruh di public/images/. Kosongkan ('') kalau belum ada.
-    image: '/images/bgabout.png',
+    image: `${import.meta.env.BASE_URL}images/logofix.png`,
     // GANTI: tulis makna nama & logo dengan cerita aslimu
     
     audience: {
@@ -102,7 +102,7 @@ export const site = {
         meta: 'Desain sesuai permintaan',
         shape: 'shirt',
         tone: 'red',
-        image: 'public/images/kaosmp.webp',
+        image: `${import.meta.env.BASE_URL}images/kaosmp.webp`,
       },
       {
         category: 'Kaos',
@@ -113,7 +113,7 @@ export const site = {
         meta: 'Tanya stok & warna',
         shape: 'shirt',
         tone: 'sand',
-        image: '',
+        image: 'images/gallery/polos.jpg',
       },
       {
         category: 'Jaket',
@@ -124,18 +124,18 @@ export const site = {
         meta: 'Bahan & model bisa dipilih',
         shape: 'jacket',
         tone: 'ink',
-        image: '',
+        image: 'images/gallery/hoodie.jpg',
       },
       {
         category: 'Jaket',
         badge: 'Custom',
-        name: 'Jaket Bomber & Varsity',
+        name: 'Jaket Almameter',
         description:
-          'Jaket bomber atau varsity dengan detail custom: warna, bordir, dan label sesuai identitas kelompokmu.',
+          'Jaket almamater custom untuk sekolah, kampus, organisasi, dan komunitas. Dapat dibuat dengan bordir logo, nama, warna, serta detail identitas sesuai kebutuhan.',
         meta: 'Tanya model tersedia',
         shape: 'jacket',
         tone: 'red',
-        image: '',
+        image: 'images/gallery/griasta.jpeg',
       },
       {
         category: 'Merchandise',
@@ -146,18 +146,18 @@ export const site = {
         meta: 'Cocok untuk event',
         shape: 'medal',
         tone: 'sand',
-        image: '',
+        image: 'images/gallery/medaligriasta.jpeg',
       },
       {
         category: 'Merchandise',
         badge: 'Custom',
-        name: 'Nametag Custom',
+        name: 'Jersey',
         description:
-          'Nametag untuk panitia, peserta, karyawan, dan komunitas dengan desain yang rapi dan jelas.',
+          'Jersey custom untuk tim, komunitas, sekolah, dan event dengan desain, bahan, serta nomor atau nama sesuai permintaan.',
         meta: 'Desain sesuai permintaan',
         shape: 'nametag',
         tone: 'ink',
-        image: '',
+        image: 'images/gallery/jersey.png',
       },
       {
         category: 'Merchandise',
@@ -168,7 +168,7 @@ export const site = {
         meta: 'Cocok untuk souvenir',
         shape: 'tote',
         tone: 'sand',
-        image: '',
+        image: 'images/gallery/totebag.jpg ',
       },
       {
         category: 'Merchandise',
@@ -179,7 +179,7 @@ export const site = {
         meta: 'Tanya bahan tersedia',
         shape: 'lanyard',
         tone: 'red',
-        image: 'public/images/lanyard.webp',
+        image: `${import.meta.env.BASE_URL}images/lanyard.webp`,
       },
             {
         category: 'Merchandise',
@@ -190,7 +190,7 @@ export const site = {
         meta: 'Tanya model tersedia',
         shape: 'cap',
         tone: 'red',
-         image: 'public/images/topi.webp',
+         image: `${import.meta.env.BASE_URL}images/topi.webp`,
       },
     ],
   },
@@ -202,19 +202,20 @@ export const site = {
     // GANTI: isi dengan foto & nama asli. Taruh foto di public/images/gallery/
     // image kosong ('') = tampil placeholder
     items: [
-      { image: '/images/gallery/smapan.jpeg', client: 'SMA Negeri 8 Denpasar', project: 'Jaket', category: 'Kategori 1' },
-      { image: '/images/gallery/slayersmansa.jpeg', client: 'SMA Negeri 1 Denpasar', project: 'Slayer', category: 'Kategori 2' },
-      { image: '/images/gallery/sd3padsam.jpeg', client: 'SD Negeri 3 Padang Sambian', project: 'Polo', category: 'Kategori 3' },
-      { image: '/images/gallery/pmrsmk2.jpeg', client: 'SMK Negeri 2 Denpasar', project: 'Jaket', category: 'Kategori 4' },
-      { image: '/images/gallery/pmrresman.jpeg', client: 'SMA Negeri 2 Denpasar', project: 'Jaket', category: 'Kategori 5' },
-      { image: '/images/gallery/paskibgriasta.jpeg', client: 'SMP PGRI 8 Denpasar', project: 'Jaket', category: 'Kategori 6' },
-      { image: '/images/gallery/medaligriasta.jpeg', client: 'SMP PGRI 8 Denpasar', project: 'Medali', category: 'Kategori 7' },
-      { image: '/images/gallery/lafavela.jpeg', client: 'La Vafela', project: 'Kaos', category: 'Kategori 8' },
-      { image: '/images/gallery/jaketpmrmu.jpeg', client: 'MTs Miftahul Ulum Denpasar', project: 'Jaket', category: 'Kategori 9' },
-      { image: '/images/gallery/griasta.jpeg', client: 'SMP PGRI 8 Denpasar', project: 'Jaket', category: 'Kategori 10' },
-      { image: '/images/gallery/bajupolri2.jpeg', client: 'Polda Bali', project: 'Polo', category: 'Kategori 11' },
-      { image: '/images/gallery/bajupolri.jpeg', client: 'Polda Bali', project: 'Polo', category: 'Kategori 12' },
-      { image: '/images/gallery/alamjamurjaket.jpeg', client: 'Alam Jamur Denpasar', project: 'Jaket', category: 'Kategori 13' },
+      { image: `${import.meta.env.BASE_URL}images/gallery/smapan.jpeg`, client: 'SMA Negeri 8 Denpasar', project: 'Jaket', category: 'Kategori 1' },
+      { image: `${import.meta.env.BASE_URL}images/gallery/slayersmansa.jpeg`, client: 'SMA Negeri 1 Denpasar', project: 'Slayer', category: 'Kategori 2' },
+      { image: `${import.meta.env.BASE_URL}images/gallery/sd3padsam.jpeg`, client: 'SD Negeri 3 Padang Sambian', project: 'Polo', category: 'Kategori 3' },
+      { image: `${import.meta.env.BASE_URL}images/gallery/pmrsmk2.jpeg`, client: 'SMK Negeri 2 Denpasar', project: 'Jaket', category: 'Kategori 4' },
+      { image: `${import.meta.env.BASE_URL}images/gallery/pmrresman.jpeg`, client: 'SMA Negeri 2 Denpasar', project: 'Jaket', category: 'Kategori 5' },
+      { image: `${import.meta.env.BASE_URL}images/gallery/paskibgriasta.jpeg`, client: 'SMP PGRI 8 Denpasar', project: 'Jaket', category: 'Kategori 6' },
+      { image: `${import.meta.env.BASE_URL}images/gallery/medaligriasta.jpeg`, client: 'SMP PGRI 8 Denpasar', project: 'Medali', category: 'Kategori 7' },
+      { image: `${import.meta.env.BASE_URL}images/gallery/lafavela.jpeg`, client: 'La Vafela', project: 'Kaos', category: 'Kategori 8' },
+      { image: `${import.meta.env.BASE_URL}images/gallery/jaketpmrmu.jpeg`, client: 'MTs Miftahul Ulum Denpasar', project: 'Jaket', category: 'Kategori 9' },
+      { image: `${import.meta.env.BASE_URL}images/gallery/griasta.jpeg`, client: 'SMP PGRI 8 Denpasar', project: 'Jaket', category: 'Kategori 10' },
+      { image: `${import.meta.env.BASE_URL}images/gallery/bajupolri2.jpeg`, client: 'Polda Bali', project: 'Polo', category: 'Kategori 11' },
+      { image: `${import.meta.env.BASE_URL}images/gallery/bajupolri.jpeg`, client: 'Polda Bali', project: 'Polo', category: 'Kategori 12' },
+      { image: `${import.meta.env.BASE_URL}images/gallery/alamjamurjaket.jpeg`, client: 'Alam Jamur Denpasar', project: 'Jaket', category: 'Kategori 13' },
+      { image: `${import.meta.env.BASE_URL}images/gallery/sunset.jpg`, client: 'Sunset Point', project: 'Polo', category: 'Kategori 14' },
     ],
   },
     sizes: {
@@ -278,7 +279,7 @@ export const site = {
       },
       {
         id: 'jersey',
-        label: 'Jersey & Jaket',
+        label: 'Jersey',
         image: '',
         showHowTo: false,
         tables: [
@@ -312,7 +313,7 @@ export const site = {
         notes: [],
         materials: [
           { title: 'Bahan jersey', items: ['Drifit Jarum 1.42 / 1.72', 'Drifit Golf', 'Serena', 'Drifit Milano', 'Drifit Benzema'] },
-          { title: 'Bahan jaket', items: ['Scuba', 'Lotto', 'Polyel Atan', 'Diadora'] },
+          
         ],
         prices: {
           title: 'Daftar harga',
@@ -340,16 +341,15 @@ export const site = {
       { value: 'Kaos Custom', label: 'Kaos Custom' },
       { value: 'Jaket Custom', label: 'Jaket Custom' },
       { value: 'Medali', label: 'Medali' },
-      { value: 'Nametag', label: 'Nametag' },
-      { value: 'Totebag', label: 'Totebag' },
+      { value: 'Jersey', label: 'Jersey' },
       { value: 'Merchandise Lainnya', label: 'Merchandise Lainnya' },
       { value: 'Lainnya', label: 'Lainnya' },
     ],
     // GANTI: nomor, email, alamat, dan jam kerja dengan data asli
     details: [
       { label: 'WhatsApp', value: '+62 831-1458-8512', href: waLink() },
-      { label: 'Email', value: 'halo@gapuramerahputih.co.id', href: 'mailto:halo@gapuramerahputih.co.id' },
-      { label: 'Alamat', value: 'Jl. Raya Tojan Jl. Raya Pering No.Br Blok C10, Pering, Kec. Blahbatuh, Kabupaten Gianyar, Bali' },
+      { label: 'Email', value: 'kaos.gapuramp.45@gmail.com', href: 'mailto:kaos.gapuramp.45@gmail.com' },
+      { label: 'Alamat', value: 'Jl. Raya Pering, Perumahan Amertha Tojan Blok C10, Pering, Kec. Blahbatuh, Kabupaten Gianyar, Bali' },
       { label: 'Jam kerja', value: 'Senin – Sabtu, 09.00 – 18.00 WIB' },
     ],
   },
@@ -358,8 +358,8 @@ export const site = {
     tagline: 'Custom sesuai permintaan.',
     // GANTI: link ke akun asli
     socials: [
-      { label: 'Instagram', href: 'https://instagram.com' },
-      { label: 'TikTok', href: 'https://tiktok.com' },
+      { label: 'Instagram', href: 'https://www.instagram.com/kaos.st_gapura.mp?dmpr=b21kOWhhc2IxYnE1' },
+      { label: 'TikTok', href: 'https://www.tiktok.com/@gapuramp?_r=1&_t=ZS-9CBpPkI920e' },
       { label: 'WhatsApp', href: waLink() },
     ],
   },

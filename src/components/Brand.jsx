@@ -3,7 +3,7 @@ export default function Brand() {
     <span className="brand">
       <img
         className="brand-logo"
-        src="/images/logofix.png"
+        src={`${import.meta.env.BASE_URL}images/logofix.png`}
         alt="Kaos Gapura Merah Putih"
       />
     </span>

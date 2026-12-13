@@ -98,7 +98,7 @@ export default function Gallery() {
 
       <div className="container">
         <p className="gallery-hint">Arahkan kursor untuk menjeda · klik foto untuk memperbesar</p>
-        <div className="gallery-clients" data-reveal>
+        <div className="gallery-clients desktop-only" data-reveal>
           <span>Pernah dipercaya oleh</span>
           <div className="audience-chips">
             {clients.map((client) => (

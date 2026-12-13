@@ -20,8 +20,9 @@ export default function App() {
         <main>
           <Hero />
           <About />
+            <Gallery />
           <Products />
-          <Gallery />
+        
           <SizeGuide />
             <Process />
           <Contact />
