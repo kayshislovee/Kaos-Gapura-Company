@@ -1056,6 +1056,11 @@ textarea {
     --header-height: 74px;
   }
 
+  .brand-logo {
+    width: 138px;
+    max-height: 58px;
+  }
+
   .container {
     width: min(100% - 40px, var(--container));
   }
@@ -1236,10 +1241,16 @@ textarea {
 
 /* Logo PNG */
 .brand-logo {
-  width: 48px;
-  height: 48px;
+  display: block;
+  width: clamp(150px, 13vw, 180px);
+  height: auto;
+  max-height: 72px;
   object-fit: contain;
   flex: 0 0 auto;
+}
+
+.brand-name {
+  display: none;
 }
 
 /* Desktop saja (mobile tetap memakai pengaturan lama) */
@@ -1461,7 +1472,7 @@ textarea {
 .about-photo {
   width: 100%;
   aspect-ratio: 4 / 5;
-  object-fit: cover;
+  object-fit: contain;
   border-radius: var(--radius);
 }
 
@@ -1825,5 +1836,234 @@ textarea {
 
   .gallery-row {
     overflow-x: auto;
+  }
+}
+/* ============================================================
+   Section Ukuran & Harga
+   ============================================================ */
+
+.size-panel {
+  max-width: 1030px;
+  margin-right: auto;
+  animation: card-in 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.size-tables {
+  display: grid;
+  gap: 30px;
+}
+
+.size-table-block h4,
+.size-howto-card h4,
+.size-materials h4,
+.size-prices h4 {
+  margin: 0 0 12px;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.size-table-wrap {
+  overflow-x: auto;
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+}
+
+.size-table {
+  width: 100%;
+  min-width: 460px;
+  border-collapse: collapse;
+  font-size: 14px;
+  text-align: center;
+}
+
+.size-table th,
+.size-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+.size-table thead th {
+  background: var(--red);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.size-table thead th:first-child,
+.size-table tbody th {
+  position: sticky;
+  left: 0;
+  text-align: left;
+}
+
+.size-table tbody th {
+  background: #1b1b1b;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.size-table td {
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+.size-table tbody tr:nth-child(even) td {
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.size-table tbody tr:last-child th,
+.size-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.size-howto {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.size-howto-card {
+  padding: 22px;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--red-light);
+  border-radius: var(--radius);
+}
+
+.size-howto-card h4 {
+  font-size: 17px;
+}
+
+.size-howto-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.size-notes {
+  display: grid;
+  gap: 8px;
+  margin-top: 26px;
+}
+
+.size-notes li {
+  position: relative;
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.size-notes li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  background: var(--red-light);
+  border-radius: 50%;
+}
+
+.size-extra {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px;
+  margin-top: 40px;
+  padding-top: 34px;
+  border-top: 1px solid var(--line);
+}
+
+.size-materials {
+  display: grid;
+  align-content: start;
+  gap: 26px;
+}
+
+.size-materials h4,
+.size-prices h4 {
+  font-size: 22px;
+}
+
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid var(--line-strong);
+}
+
+.price-table td {
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+
+.price-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.price-table td:last-child {
+  text-align: right;
+  font-weight: 600;
+  color: #e06a5c;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.price-note {
+  margin-top: 12px;
+  color: var(--muted-2);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.size-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 28px;
+  margin-top: 38px;
+}
+
+.size-original {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #e06a5c;
+}
+
+.size-original:hover {
+  color: #fff;
+}
+
+/* Menu navbar jadi lebih banyak: rapatkan sedikit di desktop */
+@media (min-width: 861px) {
+  .nav-links {
+    gap: 28px;
+  }
+}
+
+@media (max-width: 860px) {
+  .size-extra {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .size-howto {
+    grid-template-columns: 1fr;
+  }
+
+  .size-actions .btn {
+    width: 100%;
   }
 }

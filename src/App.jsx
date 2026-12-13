@@ -8,6 +8,7 @@ import WhatsAppFloat from './components/WhatsappFloat.jsx'
 import { useReveal } from './hooks/useReveal.js'
 import Process from './components/Process.jsx'
 import Gallery from './components/Gallery.jsx'
+import SizeGuide from './components/SizeGuide.jsx'
 export default function App() {
   useReveal()
 
@@ -21,6 +22,7 @@ export default function App() {
           <About />
           <Products />
           <Gallery />
+          <SizeGuide />
             <Process />
           <Contact />
         </main>
